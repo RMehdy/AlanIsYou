@@ -1,0 +1,31 @@
+Baba Is You
+
+
+
+Analyse théorique
+
+1. il s'agit d'un jeu de réflexion, de casse tête.
+
+2. Modification des règles du jeu, déplacement par "case" du personnage, environnement si poussé.
+
+3. Le jeu en lui même fait penser à une form de coding/ algorithme (placer les block pour modifier le jeu)
+
+4. Je suppose que le jeu analyse la position des block par rapport a des "enclencheur" tels que is ou and. en fonction de ses derniers le jeu est en mesure de détecté un object (baba, rock) par rapport a une règle (you, win, push). selon l'agencement des block, il peut modifier ou non les règles du niveau.
+
+5. selon moi il y'a trois point majeurs qui travaille ensemble, les objets, les déclencheurs et les règles.
+
+6. je ne connaissais pas du tout le jeu. Je l'ai trouver sympa notamment l'aspect très réflechie sur les solution pour réussir les different niveau.
+
+
+
+
+Pratique:
+
+1. celons moi la mécanique de changement de règles est la mécanique principal
+
+2. j'ai fait le choix de crée 3 blueprint, 1 pour le "IS", un pour le type d'objet et un pour le type de règle.
+News: après avoir tester plein de truc que je n'ai pas push car non pertinent qui ne fonctionne pas, sa ma mis un coup au moral qui ma fortement démotivé.
+
+3.
+
+4. Sympa en terme de réflexion est logique, mais très frustrant coté codding de mon coté.
